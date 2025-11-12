@@ -1,0 +1,98 @@
+Survey Report on Types of Blockchains and Their Real-Time Use Cases
+1. Introduction
+
+Blockchain is a revolutionary technology that allows secure, transparent, and tamper-proof recording of data. It works as a distributed ledger where information is stored across multiple computers in a network, eliminating the need for a central authority. Each record, called a block, contains data, a timestamp, and a cryptographic hash of the previous block, forming a secure chain.
+
+Over the years, blockchain technology has evolved into different types to serve various business and industrial needs. This report discusses the main types of blockchains and their real-time applications.
+
+2. Types of Blockchains
+2.1 Public Blockchain
+
+A Public Blockchain is open to everyone. Anyone can join, read, write, or participate in the consensus process. These blockchains are completely decentralized and transparent.
+
+Examples: Bitcoin, Ethereum, Litecoin
+
+Consensus Mechanisms Used: Proof of Work (PoW), Proof of Stake (PoS)
+
+Advantages: Transparency, security, and full decentralization
+
+Disadvantages: Slower transaction speed and high energy consumption
+
+Use Case Example:
+
+Bitcoin: Used for peer-to-peer digital currency transactions without any bank or intermediary.
+
+Ethereum: Used for creating decentralized applications (DApps) and smart contracts.
+
+2.2 Private Blockchain
+
+A Private Blockchain is controlled by a single organization. Only authorized members can access and validate transactions. It is mainly used by enterprises for internal data management.
+
+Examples: Hyperledger Fabric, R3 Corda
+
+Advantages: High speed, privacy, and better control
+
+Disadvantages: Less decentralized and requires trust in the managing organization
+
+Use Case Example:
+
+IBM Hyperledger Fabric: Used by companies for supply chain tracking and enterprise data management.
+
+Banking Systems: Used for secure, fast internal fund transfers between branches.
+
+2.3 Consortium (Federated) Blockchain
+
+A Consortium Blockchain is a semi-private blockchain controlled by a group of organizations rather than a single entity. It balances decentralization and privacy.
+
+Examples: Energy Web Foundation, Quorum (by J.P. Morgan)
+
+Advantages: Improved efficiency, shared responsibility, and faster transactions
+
+Disadvantages: Requires cooperation among members and is less transparent than public blockchains
+
+Use Case Example:
+
+Banking and Finance: Multiple banks use consortium blockchains for interbank settlements.
+
+Healthcare: Hospitals and insurers share patient data securely on a common blockchain.
+
+2.4 Hybrid Blockchain
+
+A Hybrid Blockchain combines features of both public and private blockchains. It allows certain data to be public while keeping sensitive information private.
+
+Examples: Dragonchain, XinFin (XDC Network)
+
+Advantages: Flexibility, scalability, and controlled transparency
+
+Disadvantages: Complex architecture and management
+
+Use Case Example:
+
+Government Systems: Public services can be transparent while sensitive citizen data remains private.
+
+Retail Sector: Product information can be public, while internal supplier contracts remain private.
+
+3. Real-Time Applications of Blockchain
+Sector	Use Case	Example
+Finance	Digital currencies, cross-border payments	Bitcoin, Ripple
+Supply Chain	Product tracking, origin verification	IBM Food Trust (used by Walmart)
+Healthcare	Patient record management	MedRec project
+Voting Systems	Transparent and tamper-proof voting	Voatz (used in pilot projects in the USA)
+Real Estate	Property registration and ownership tracking	Propy
+Energy Sector	Peer-to-peer energy trading	Power Ledger
+Education	Secure certificate verification	MIT Blockchain-based diploma system
+4. Conclusion
+
+Blockchain technology is reshaping how data is stored, shared, and verified. Each type of blockchain—public, private, consortium, and hybrid—has its unique benefits and challenges. Public blockchains are ideal for open systems like cryptocurrencies, while private and consortium blockchains are best for enterprise and organizational use. Hybrid models combine both worlds for greater flexibility.
+
+With growing adoption across industries like finance, healthcare, supply chain, and government, blockchain is not just a buzzword—it is a foundational technology for the digital future.
+
+5. References
+
+Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.
+
+IBM Blockchain – https://www.ibm.com/blockchain
+
+Ethereum Foundation – https://ethereum.org
+
+Hyperledger Fabric Documentation – https://hyperledger.org
